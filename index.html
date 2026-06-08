@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="柘城县恒丰食品有限公司 - 专注辣椒产业15年，FDA认证，年产能50000吨，您的可信赖合作伙伴。Zhecheng Hengfeng Food Co., Ltd. - 15 Years Specializing in Chili Industry.">
+    <meta name="keywords" content="辣椒干,辣椒碎,辣椒粉,辣椒酱,蒜制品,chili dry,crushed chili,chili powder,chili sauce,garlic products,恒丰食品,Hengfeng Food">
+    <title>柘城县恒丰食品有限公司 - 首页 | Zhecheng Hengfeng Food Co., Ltd.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.jpg" type="image/png">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌶️</span>
+                    <div class="logo-text">
+                        <span class="logo-zh">柘城县恒丰食品有限公司</span>
+                        <span class="logo-en">Hengfeng Food Co., Ltd.</span>
+                    </div>
+                </a>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link active" data-i18n="nav.home">首页</a></li>
+                        <li><a href="about.html" class="nav-link" data-i18n="nav.about">关于我们</a></li>
+                        <li class="has-dropdown">
+                            <a href="products.html" class="nav-link" data-i18n="nav.products" onclick="toggleDropdown(event, this.parentElement)">产品中心</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="products/chili-dry.html" data-i18n="nav.sub.chiliDry">辣椒干系列</a></li>
+                                <li><a href="products/chili-crushed.html" data-i18n="nav.sub.chiliCrushed">辣椒碎系列</a></li>
+                                <li><a href="products/chili-powder.html" data-i18n="nav.sub.chiliPowder">辣椒粉系列</a></li>
+                                <li><a href="products/chili-sauce.html" data-i18n="nav.sub.chiliSauce">辣椒酱系列</a></li>
+                                <li><a href="products/chili-oil.html" data-i18n="nav.sub.chiliOil">辣椒油系列</a></li>
+                                <li class="dropdown-divider"></li>
+                                <li><a href="products/garlic.html" data-i18n="nav.sub.garlic">蒜制品系列</a></li>
+                                <li><a href="products/onion.html" data-i18n="nav.sub.onion">白洋葱系列</a></li>
+                                <li><a href="products/spices.html" data-i18n="nav.sub.spices">香辛料系列</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="quality.html" class="nav-link" data-i18n="nav.quality">质量控制</a></li>
+                        <li><a href="news.html" class="nav-link" data-i18n="nav.news">新闻动态</a></li>
+                        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">联系我们</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="navbar-toggle" id="navbarToggle" onclick="toggleNavbar()" title="展开/收起导航">
+                        <span></span>
+                    </button>
+                    <button class="lang-switch" id="langSwitch" onclick="toggleLang()">
+                        <span class="lang-zh">中</span>
+                        <span class="lang-divider">/</span>
+                        <span class="lang-en">EN</span>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMobileMenu()">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Overlay (for mobile side menu) -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-i18n="hero.title">柘城县恒丰食品有限公司</h1>
+                    <p class="hero-subtitle" data-i18n="hero.subtitle">专注辣椒产业15年 · 您的可信赖合作伙伴</p>
+                    <div class="hero-features">
+                        <div class="hero-feature">
+                            <span class="feature-icon">✓</span>
+                            <span data-i18n="hero.feature1">FDA认证</span>
+                        </div>
+                        <div class="hero-feature">
+                            <span class="feature-icon">✓</span>
+                            <span data-i18n="hero.feature2">年产能50000吨</span>
+                        </div>
+                        <div class="hero-feature">
+                            <span class="feature-icon">✓</span>
+                            <span data-i18n="hero.feature3">支持定制加工</span>
+                        </div>
+                        <div class="hero-feature">
+                            <span class="feature-icon">✓</span>
+                            <span data-i18n="hero.feature4">24小时快速响应</span>
+                        </div>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="contact.html" class="btn btn-primary" data-i18n="hero.cta1">获取报价</a>
+                        <a href="恒丰画册.pdf" class="btn btn-outline" data-i18n="hero.cta2" target="_blank">下载目录</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll" onclick="document.getElementById('about-brief').scrollIntoView({behavior:'smooth'})">
+                <span data-i18n="hero.scroll">向下滚动</span>
+                <svg width="24" height="24" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </div>
+        </section>
+
+        <!-- About Brief Section -->
+        <section class="about-brief section" id="about-brief">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="about.title">关于我们</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-brief-grid">
+                    <div class="about-brief-image">
+                        <img src="images/company-factory.jpg" alt="柘城县恒丰食品有限公司 - 工厂全景" loading="lazy">
+                    </div>
+                    <div class="about-brief-text">
+                        <p data-i18n="about.brief">柘城县恒丰食品有限公司成立于2008年，位于中国辣椒之乡——河南省商丘市柘城县。公司集辣椒种植、收储、生产加工、销售为一体，拥有完整的产业链。公司拥有现代化生产车间15000平方米，年加工能力50000吨。产品包括辣椒干、辣椒碎、辣椒粉、辣椒酱、蒜制品等系列，远销日本、韩国、新加坡、马来西亚、泰国等东南亚国家以及美国、加拿大、澳大利亚、英国、法国等欧美国家和地区。公司始终坚持"质量第一，客户至上"的经营理念，已通过FDA、HACCP、ISO22000、有机产品等多项国际认证。</p>
+                        <a href="about.html" class="btn btn-secondary" data-i18n="about.more">了解更多</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section class="featured-products section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="products.title">核心产品</h2>
+                    <div class="section-line"></div>
+                    <p class="section-subtitle" data-i18n="products.subtitle">6大系列，满足全球客户多样化需求</p>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-chili-dry.jpg" alt="辣椒干系列 - Chili Dry Series" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 data-i18n="product.cat1.name">辣椒干系列</h3>
+                            <p class="product-en">Chili Dry Series</p>
+                            <p data-i18n="product.cat1.desc">11大辣椒品种，从高辣到微辣完整覆盖，按品种和辣度分类</p>
+                            <a href="products/chili-dry.html" class="product-link" data-i18n="common.learnMore">查看详情 →</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-chili-crushed.jpg" alt="辣椒碎系列 - Chili Crushed Series" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 data-i18n="product.cat2.name">辣椒碎系列</h3>
+                            <p class="product-en">Chili Crushed Series</p>
+                            <p data-i18n="product.cat2.desc">辣椒碎、辣椒丝、辣椒段、辣椒圈、辣椒籽，6大品类满足食品加工需求</p>
+                            <a href="products/chili-crushed.html" class="product-link" data-i18n="common.learnMore">查看详情 →</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-chili-powder.jpg" alt="辣椒粉系列 - Chili Powder Series" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 data-i18n="product.cat3.name">辣椒粉系列</h3>
+                            <p class="product-en">Chili Powder Series</p>
+                            <p data-i18n="product.cat3.desc">高辣粉、甜椒粉、烟熏甜椒粉，4大品类满足全球调味品市场</p>
+                            <a href="products/chili-powder.html" class="product-link" data-i18n="common.learnMore">查看详情 →</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-onion.jpg" alt="白洋葱系列 - White Onion Series" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 data-i18n="product.cat4.name">白洋葱系列</h3>
+                            <p class="product-en">White Onion Series</p>
+                            <p data-i18n="product.cat4.desc">洋葱圈、洋葱片、洋葱粉，3大品类满足调味品和食品加工需求</p>
+                            <a href="products/onion.html" class="product-link" data-i18n="common.learnMore">查看详情 →</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-garlic.jpg" alt="蒜制品系列 - Garlic Products Series" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 data-i18n="product.cat5.name">蒜制品系列</h3>
+                            <p class="product-en">Garlic Products Series</p>
+                            <p data-i18n="product.cat5.desc">蒜片、蒜粒、蒜粉、油炸蒜酥，5大品类满足调味品和餐饮需求</p>
+                            <a href="products/garlic.html" class="product-link" data-i18n="common.learnMore">查看详情 →</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-spices.jpg" alt="香辛料系列 - Spices & Herbs Series" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 data-i18n="product.cat6.name">香辛料系列</h3>
+                            <p class="product-en">Spices & Herbs Series</p>
+                            <p data-i18n="product.cat6.desc">肉桂、八角、花椒、胡椒等15大香辛料，满足餐饮和食品加工需求</p>
+                            <a href="products/spices.html" class="product-link" data-i18n="common.learnMore">查看详情 →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advantages Section -->
+        <section class="advantages section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="advantages.title">为什么选择我们</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="advantages-grid">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">🌿</div>
+                        <h3 data-i18n="advantage1.title">纯天然 · 高品质</h3>
+                        <p data-i18n="advantage1.desc">100%纯辣椒+盐，无任何添加剂。从种植到加工全程可追溯，确保产品纯净天然。</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon">📊</div>
+                        <h3 data-i18n="advantage2.title">质量稳定 · 一致性</h3>
+                        <p data-i18n="advantage2.desc">严格的质量控制体系，确保每批次产品风味、色泽、辣度保持一致，保质期长达2年。</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon">✅</div>
+                        <h3 data-i18n="advantage3.title">国际认证 · 合规生产</h3>
+                        <p data-i18n="advantage3.desc">已通过FDA注册、HACCP、ISO22000、有机产品等国际认证，符合全球市场准入标准。</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon">🌍</div>
+                        <h3 data-i18n="advantage4.title">全球出口 · 专业服务</h3>
+                        <p data-i18n="advantage4.desc">产品远销30+国家和地区，专业外贸团队提供7×24小时服务，支持OEM/ODM定制。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats section bg-primary">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label" data-i18n="stat.years">年行业经验</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50,000</span>
+                        <span class="stat-label" data-i18n="stat.capacity">吨年产能</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">30+</span>
+                        <span class="stat-label" data-i18n="stat.countries">出口国家</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">90%</span>
+                        <span class="stat-label" data-i18n="stat.export">出口业务占比</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section section">
+            <div class="container">
+                <div class="cta-card">
+                    <h2 data-i18n="cta.title">准备好与我们合作了吗？</h2>
+                    <p data-i18n="cta.desc">立即联系我们，获取产品报价和免费样品。我们的团队将在24小时内回复您！</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary" data-i18n="cta.contact">联系我们</a>
+                        <a href="products.html" class="btn btn-outline-dark" data-i18n="cta.products">浏览产品</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🌶️</span>
+                        <span data-i18n="footer.company">柘城县恒丰食品有限公司</span>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer.tagline">专注辣椒产业15年，您的可信赖合作伙伴</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.quickLinks">快速链接</h4>
+                    <div class="footer-quick-links">
+                        <a href="index.html" data-i18n="nav.home">首页</a>
+                        <a href="about.html" data-i18n="nav.about">关于我们</a>
+                        <a href="products.html" data-i18n="nav.products">产品中心</a>
+                        <a href="quality.html" data-i18n="nav.quality">质量控制</a>
+                        <a href="news.html" data-i18n="nav.news">新闻动态</a>
+                        <a href="contact.html" data-i18n="nav.contact">联系我们</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.contact">联系方式</h4>
+                    <ul class="footer-contact">
+                        <li>📍 <span data-i18n="footer.address">中国河南省商丘市柘城县产业集聚区</span></li>
+                        <li>📧 sales@zchenghengfeng.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.social">社交媒体</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Facebook">FB</a>
+                        <a href="#" class="social-link" title="Instagram">IG</a>
+                        <a href="#" class="social-link" title="LinkedIn">IN</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2008-2026 <span data-i18n="footer.company">柘城县恒丰食品有限公司</span> <span data-i18n="footer.rights">版权所有</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js?v=20260608"></script>
+    <script src="js/main.js?v=20260608"></script>
+</body>
+</html>
